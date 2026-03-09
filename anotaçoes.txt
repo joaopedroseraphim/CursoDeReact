@@ -1,0 +1,60 @@
+React:
+
+o que é:
+o react é uma biblioteca usada para criar interfaces de usuario interativas
+foi desenvolvido pela meta
+pode ser usado para criar aplicacoes em desktop android e ios
+    react native -> ios & android
+    electron -> desktop
+precisa ter o node para criar projetos react
+o react cria uma SPA (single page aplication) que so usa uma pagina .html 
+o react implementa a aplicaçao por meio de javascript usando os componentes
+
+componentes:
+no react a aplicaçao é dividida em varios componentes
+é usado JSX para escreve-los
+cada componente é uma funçao javascript
+em fada funçao so é possivel retornar UM elemento e nada mais (uma div por exemplo)
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+vite:
+
+o que é:
+o vite é uma ferramenta que ira auxiliar a criar o projeto ela vai criar automaticamente todos os arquivos necessarios para o projeto
+
+como usar:
+npm create vite@5.5.2 -> selecione react
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+tailwind:
+
+o que é:
+é uma biblioteca que permite que estilize os componentes utilizando classes 
+
+como installar:
+npm install -D tailwindcss@3.4.10 postcss@8.4.41 autoprefixer@10.4.20
+npm audit fix --force (se necessario)
+npx tailwindcss init -p
+adicionar -> "./index.html", "./src/**/*/.{js,ts,jsx,tsx}" ao content no tailwind.config.js
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+lucide:
+
+o que é:
+é uma biblioteca de icones para tailwind
+
+como instalar:
+npm install lucide-react@0.435.0
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+react router dom:
+
+o que é:
+serve para fazer o caminho entre paginas em um sistema react
+
+como instalar:
+npm install react-router-dom
